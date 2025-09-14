@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كود تك | روّاد الحلول البرمجية</title>
+    <!-- Bootstrap 5 RTL -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Cairo:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+          <a class="navbar-brand logo" href="#">
+            <span class="code">{</span>كود<span class="code">}</span> تك
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item"><a class="nav-link active" href="#home">الرئيسية</a></li>
+              <li class="nav-item"><a class="nav-link" href="#about">من نحن</a></li>
+              <li class="nav-item"><a class="nav-link" href="#services">خدماتنا</a></li>
+              <li class="nav-item"><a class="nav-link" href="#partners">شركاؤنا</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">اتصل بنا</a></li>
+            </ul>
+            <a href="#quote" class="btn btn-primary">اطلب عرض سعر</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="side-nav d-none d-lg-block">
+        <a href="#home" class="nav-dot active"></a>
+        <a href="#about" class="nav-dot"></a>
+        <a href="#services" class="nav-dot"></a>
+        <a href="#partners" class="nav-dot"></a>
+        <a href="#contact" class="nav-dot"></a>
+      </div>
+
+    <!-- القسم الرئيسي -->
+    <section id="home" class="hero-section">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-7">
+              <h1 class="hero-title" style="color: #EF5C00;">حلول برمجية عالمية  المستوى</h1>
+              <p class="hero-subtitle">نحن نبني لك حلولًا رقمية مبتكرة تدفع عملك إلى الأمام بثقة وثبات.</p>
+            </div>
+            <div class="col-lg-5">
+              <!-- نموذج عرض السعر -->
+              <form id="quote" class="bg-white p-4 rounded shadow-sm">
+                <h5 class="mb-3 text-dark fw-bold">اطلب عرض سعر سريع</h5>
+                <input type="text" class="form-control mb-2" placeholder="الاسم الكامل" required />
+                <input type="email" class="form-control mb-2" placeholder="البريد الإلكتروني" required />
+                <select class="form-control mb-2" required>
+                  <option disabled selected>اختر الخدمة</option>
+                  <option>تطوير برمجيات</option>
+                  <option>تصميم مواقع</option>
+                  <option>استشارات تقنية</option>
+                  <option>ذكاء اصطناعي</option>
+                </select>
+                <textarea rows="3" class="form-control mb-2" placeholder="وصف مختصر لطلبك" required></textarea>
+                <button class="btn btn-primary w-100">إرسال</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <!-- قسم من نحن -->
+    <section id="about" class="section bg-white">
+        <div class="container">
+            <h2 class="section-title text-center">من نحن</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="pe-lg-5 animate-on-scroll">
+                        <h3 class="mb-4">شركة <span style="color: #EF5C00; font-weight: 900;">كود تك</span> روّاد الحلول البرمجية</h3>
+                        <p class="lead">نحن شركة برمجيات متخصصة في تقديم حلول تقنية مبتكرة وعالية الجودة لتمكين الأفراد والمؤسسات من مواكبة التحول الرقمي بثقة وكفاءة.</p>
+                        <p>تأسست شركتنا على أسس راسخة من الخبرة والابتكار، حيث نلتزم بتقديم حلول مخصصة تلبي احتياجات عملائنا وتسهم في تطوير أعمالهم وتحقيق أهدافهم الاستراتيجية.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row g-4 animate-on-scroll">
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center py-4">
+                                    <i class="fas fa-bullseye fa-3x mb-3 "style="color: #EF5C00;" ></i>
+                                    <h4>رؤيتنا</h4>
+                                    <p>الريادة في صناعة البرمجيات من خلال حلول تقنية مبتكرة ومستدامة وذات تأثير.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center py-4">
+                                    <i class="fas fa-paper-plane fa-3x mb-3 "style="color: #EF5C00;"></i>
+                                    <h4>رسالتنا</h4>
+                                    <p>تمكين المؤسسات من خلال حلول برمجية متكاملة تلبي احتياجاتهم وتطور أعمالهم.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center py-4">
+                                    <i class="fas fa-gem fa-3x mb-3 "style="color: #EF5C00;"></i>
+                                    <h4>قيمنا</h4>
+                                    <p>الابتكار، الجودة، الشراكة، التميز، المسؤولية الاجتماعية.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center py-4">
+                                    <i class="fas fa-users fa-3x mb-3 "style="color: #EF5C00;"></i>
+                                    <h4>فريقنا</h4>
+                                    <p>كفاءات وطنية متخصصة في كافة المجالات التقنية.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <h2 class="text-center section-title animate-on-scroll">خدماتنا</h2>
+            <p class="text-center mb-5 lead animate-on-scroll">نقدم مجموعة متكاملة من الحلول البرمجية المصممة خصيصًا لاحتياجات عملك</p>
+            
+            <div class="row g-4">
+                <!-- خدمة 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code" style="color: #EF5C00;"></i>
+                        </div>
+                        <h3>تطوير البرمجيات</h3>
+                        <p>تصميم وتطوير حلول برمجية مخصصة تلبي احتياجات عملك بدءاً من التطبيقات البسيطة وحتى الأنظمة المعقدة.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary mt-3">المزيد</a>
+                    </div>
+                </div>
+                
+                <!-- خدمة 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">
+                            <i class="fas fa-project-diagram" style="color: #EF5C00;"></i>
+                        </div>
+                        <h3>تحليل وتصميم الأنظمة</h3>
+                        <p>تحليل متطلبات العمل وتصميم أنظمة متكاملة تلبي احتياجاتك بأعلى معايير الجودة والأداء.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary mt-3">المزيد</a>
+                    </div>
+                </div>
+                
+                <!-- خدمة 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">
+                            <i class="fas fa-globe" style="color: #EF5C00;"></i>
+                        </div>
+                        <h3>تصميم مواقع الويب</h3>
+                        <p>تصميم مواقع ويب احترافية وجذابة تتوافق مع معايير السيو وتوفر تجربة مستخدم ممتازة.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary mt-3">المزيد</a>
+                    </div>
+                </div>
+                
+                <!-- خدمة 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">
+                            <i class="fas fa-tools" style="color: #EF5C00;"></i>
+                        </div>
+                        <h3>صيانة البرمجيات</h3>
+                        <p>نوفر خدمات صيانة دورية وتحديثات مستمرة لضمان استمرارية عمل أنظمتك بكفاءة وأمان.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary mt-3">المزيد</a>
+                    </div>
+                </div>
+                
+                <!-- خدمة 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">
+                            <i class="fas fa-brain" style="color: #EF5C00;"></i>
+                        </div>
+                        <h3>الذكاء الاصطناعي</h3>
+                        <p>حلول ذكاء اصطناعي وتعلم آلي تساعدك على اتخاذ قرارات أكثر ذكاءً بناءً على تحليل بياناتك.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary mt-3">المزيد</a>
+                    </div>
+                </div>
+                
+                <!-- خدمة 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt" style="color: #EF5C00;"></i>
+                        </div>
+                        <h3>أمن المعلومات</h3>
+                        <p>حلول أمنية متكاملة لحماية بياناتك وأنظمتك من التهديدات الإلكترونية والمخاطر الأمنية.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary mt-3">المزيد</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم فريق العمل -->
+    <section class="section bg-white">
+        <div class="container">
+            <h2 class="text-center section-title animate-on-scroll">فريقنا</h2>
+            <p class="text-center mb-5 lead animate-on-scroll">كفاءات وطنية متخصصة في كافةالمجالات التقنية</p>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-member animate-on-scroll">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="فريق العمل" class="team-img">
+                        <div class="team-overlay">
+                            <h4>أحمد علي</h4>
+                            <p>مدير تقني</p>
+                            <div class="social-icons">
+                                <a href="#"><i class="fab fa-twitter" style="color: #EF5C00;"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in" style="color: #EF5C00;"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-member animate-on-scroll">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="فريق العمل" class="team-img">
+                        <div class="team-overlay">
+                            <h4>سارة محمد</h4>
+                            <p>مصممة واجهات</p>
+                            <div class="social-icons">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-member animate-on-scroll">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="فريق العمل" class="team-img">
+                        <div class="team-overlay">
+                            <h4>محمد عبدالله</h4>
+                            <p>مطور برمجيات</p>
+                            <div class="social-icons">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-member animate-on-scroll">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="فريق العمل" class="team-img">
+                        <div class="team-overlay">
+                            <h4>نورا أحمد</h4>
+                            <p>خبيرة أمن معلومات</p>
+                            <div class="social-icons">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المشاريع -->
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <h2 class="text-center section-title animate-on-scroll">مشاريعنا</h2>
+            <p class="text-center mb-5 lead animate-on-scroll">بعض من أعمالنا التي نفخر بها</p>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="مشروع" class="img-fluid">
+                        <div class="project-overlay">
+                            <h3>نظام إدارة المستشفيات</h3>
+                            <p>نظام متكامل لإدارة كافة عمليات المستشفى</p>
+                            <a href="#" class="btn btn-outline-light mt-3">عرض التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="مشروع" class="img-fluid">
+                        <div class="project-overlay">
+                            <h3>منصة تعليم إلكتروني</h3>
+                            <p>منصة متكاملة للتعليم عن بعد</p>
+                            <a href="#" class="btn btn-outline-light mt-3">عرض التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="مشروع" class="img-fluid">
+                        <div class="project-overlay">
+                            <h3>تطبيق جوال للتجارة</h3>
+                            <p>تطبيق متكامل لإدارة المتاجر الإلكترونية</p>
+                            <a href="#" class="btn btn-outline-light mt-3">عرض التفاصيل</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5 animate-on-scroll">
+                <a href="#" class="btn btn-primary">عرض جميع المشاريع</a>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- قسم العملاء -->
+    <section id="partners" class="section bg-white">
+        <div class="container">
+            <h2 class="text-center section-title animate-on-scroll">عملاؤنا</h2>
+            <p class="text-center mb-5 lead animate-on-scroll">شركات وطنية ودولية وثقوا بخدماتنا</p>
+            
+            <div class="row align-items-center justify-content-center g-4 animate-on-scroll">
+                <div class="col-lg-2 col-md-3 col-4">
+                    <img src="https://via.placeholder.com/150x80?text=Client+1" alt="عميل" class="img-fluid grayscale">
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <img src="https://via.placeholder.com/150x80?text=Client+2" alt="عميل" class="img-fluid grayscale">
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <img src="https://via.placeholder.com/150x80?text=Client+3" alt="عميل" class="img-fluid grayscale">
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <img src="https://via.placeholder.com/150x80?text=Client+4" alt="عميل" class="img-fluid grayscale">
+                </div>
+                <div class="col-lg-2 col-md-3 col-4">
+                    <img src="https://via.placeholder.com/150x80?text=Client+5" alt="عميل" class="img-fluid grayscale">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال -->
+    <section id="contact" class="section bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center section-title animate-on-scroll">اتصل بنا</h2>
+            <p class="text-center mb-5 lead animate-on-scroll">نرحب بجميع استفساراتك ونسعد بخدمتك</p>
+            
+            <div class="row">
+                <div class="col-lg-5 mb-5 mb-lg-0 animate-on-scroll">
+                    <h3 class="mb-4">معلومات التواصل</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-4">
+                            <i class="fas fa-map-marker-alt fa-fw me-3"></i>
+                            <span>صنعاء - شارع صخر</span>
+                        </li>
+                        <li class="mb-4">
+                            <i class="fas fa-phone fa-fw me-3"></i>
+                            <a href="tel:+777000777" class="text-white">777 000 777</a>
+                        </li>
+                        <li class="mb-4">
+                            <i class="fas fa-envelope fa-fw me-3"></i>
+                            <a href="mailto:codetech@gmail.com" class="text-white">codetech@gmail.com</a>
+                        </li>
+                    </ul>
+                    
+                    <h3 class="mt-5 mb-4">مواعيد العمل</h3>
+                    <p>من الأحد إلى الخميس: 8 صباحاً - 4 مساءً</p>
+                    
+                    <div class="social-icons mt-5">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7 animate-on-scroll">
+                    <form id="contactForm" class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-4">
+                                    <input type="text" class="form-control" id="name" placeholder="اسمك الكامل" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-4">
+                                    <input type="email" class="form-control" id="email" placeholder="بريدك الإلكتروني" required>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <input type="text" class="form-control" id="subject" placeholder="عنوان الرسالة">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <select class="form-control" id="service" required>
+                                <option value="" disabled selected>اختر الخدمة</option>
+                                <option>تطوير البرمجيات</option>
+                                <option>تحليل وتصميم الأنظمة</option>
+                                <option>تصميم مواقع الويب</option>
+                                <option>صيانة البرمجيات</option>
+                                <option>الذكاء الاصطناعي</option>
+                                <option>أمن المعلومات</option>
+                                <option>استشارات تقنية</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <textarea class="form-control" id="message" rows="5" placeholder="رسالتك" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-lg">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <div class="footer-logo mb-4">
+                        <div class="logo">
+                            <span class="code">{</span>كود<span class="code">}</span> تك
+                        </div>
+                    </div>
+                    <p>شركة برمجيات متخصصة في تقديم حلول تقنية مبتكرة وعالية الجودة لتمكين الأفراد والمؤسسات من مواكبة التحول الرقمي بثقة وكفاءة.</p>
+                </div>
+                
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h5 class="mb-4">روابط سريعة</h5>
+                    <ul>
+                        <li><a href="#">الرئيسية</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#services">خدماتنا</a></li>
+                        <li><a href="#projects">مشاريعنا</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
+                    <h5 class="mb-4">خدماتنا</h5>
+                    <ul>
+                        <li><a href="#">تطوير البرمجيات</a></li>
+                        <li><a href="#">تصميم مواقع الويب</a></li>
+                        <li><a href="#">الذكاء الاصطناعي</a></li>
+                        <li><a href="#">أمن المعلومات</a></li>
+                        <li><a href="#">استشارات تقنية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="mb-4">اشترك في نشرتنا</h5>
+                    <p>اشترك لتصلك آخر أخبارنا وعروضنا.</p>
+                    <form class="mt-4">
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="بريدك الإلكتروني">
+                            <button class="btn btn-primary" type="button">اشترك</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="copyright mt-5">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p>&copy; 2023 <span class="text-primary">كود تك</span>. جميع الحقوق محفوظة.</p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <p>تصميم وتطوير <a href="#" class="text-primary">كود تك</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script>
+        // تنشيط شريط التنقل عند التمرير
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // تنشيط العناصر عند التمرير
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.animate-on-scroll');
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.2;
+                
+                if (elementPosition < screenPosition) {
+                    element.classList.add('animated');
+                }
+            });
+        }
+        
+        // تحديث النقاط الجانبية عند التمرير
+        function updateSideNav() {
+            const sections = document.querySelectorAll('section');
+            const navDots = document.querySelectorAll('.nav-dot');
+            
+            sections.forEach((section, index) => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top <= 100 && rect.bottom >= 100) {
+                    navDots.forEach(dot => dot.classList.remove('active'));
+                    navDots[index].classList.add('active');
+                }
+            });
+        }
+        
+        // النقر على النقاط الجانبية للانتقال
+        document.querySelectorAll('.nav-dot').forEach(dot => {
+            dot.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetSection.offsetTop - 70,
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // إرسال نموذج الاتصال
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // هنا يمكنك إضافة كود إرسال النموذج إلى الخادم
+            const name = document.getElementById('name').value;
+            const service = document.getElementById('service').value;
+            
+            alert(`شكراً ${name} على تواصلك معنا بخصوص ${service}. سنرد عليك في أقرب وقت ممكن.`);
+            
+            // إعادة تعيين النموذج
+            this.reset();
+        });
+        
+        // تنشيط التأثيرات عند التحميل والتمرير
+        window.addEventListener('load', animateOnScroll);
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('scroll', updateSideNav);
+        
+        // تأثيرات إضافية للبطاقات عند التحويم
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-15px) rotateX(5deg)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) rotateX(0)';
+            });
+        });
+    </script>
+</body>
+</html>
